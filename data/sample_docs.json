@@ -1,0 +1,108 @@
+
+[
+    {
+        "id": 1,
+        "title": "Introduction to Machine Learning",
+        "content": "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves. The process begins with observations or data, such as examples, direct experience, or instruction, in order to look for patterns in data and make better decisions in the future.",
+        "source": "ml_basics.pdf",
+        "metadata": {"topic": "ml_intro", "difficulty": "beginner"}
+    },
+    {
+        "id": 2,
+        "title": "Supervised Learning Algorithms",
+        "content": "Supervised learning is the machine learning task of learning a function that maps an input to an output based on example input-output pairs. It infers a function from labeled training data consisting of a set of training examples. Common supervised learning algorithms include linear regression for predicting continuous values, logistic regression for classification, decision trees that create tree-like models of decisions, random forests that combine multiple decision trees, and support vector machines that find optimal hyperplanes for classification.",
+        "source": "supervised_learning.pdf",
+        "metadata": {"topic": "supervised", "difficulty": "intermediate"}
+    },
+    {
+        "id": 3,
+        "title": "Unsupervised Learning Explained",
+        "content": "Unsupervised learning is a type of machine learning that looks for previously undetected patterns in a dataset with no pre-existing labels and with a minimum of human supervision. Unlike supervised learning, unsupervised algorithms work with unlabeled data. The main algorithms include K-means clustering for grouping similar data points, hierarchical clustering for building tree-like structures, DBSCAN for density-based clustering, principal component analysis for dimensionality reduction, and autoencoders for learning compressed representations.",
+        "source": "unsupervised_learning.pdf",
+        "metadata": {"topic": "unsupervised", "difficulty": "intermediate"}
+    },
+    {
+        "id": 4,
+        "title": "Neural Networks Deep Dive",
+        "content": "A neural network is a series of algorithms that endeavors to recognize underlying relationships in a set of data through a process that mimics the way the human brain operates. Neural networks can adapt to changing input so the network generates the best possible result without needing to redesign the output criteria. Key components include input layer that receives data, hidden layers that process information through weighted connections, output layer that produces final predictions, and activation functions like ReLU, sigmoid, and softmax that introduce non-linearity.",
+        "source": "neural_networks.pdf",
+        "metadata": {"topic": "deep_learning", "difficulty": "advanced"}
+    },
+    {
+        "id": 5,
+        "title": "Transfer Learning Fundamentals",
+        "content": "Transfer learning is a research problem in machine learning that focuses on storing knowledge gained while solving one problem and applying it to a different but related problem. For example, knowledge gained while learning to recognize cars could apply when trying to recognize trucks. This is particularly useful when you have limited data for your target task. Popular approaches include fine-tuning pre-trained models like BERT for NLP tasks or ResNet for image tasks, using pre-trained models as feature extractors, and domain adaptation techniques.",
+        "source": "transfer_learning.pdf",
+        "metadata": {"topic": "transfer_learning", "difficulty": "intermediate"}
+    },
+    {
+        "id": 6,
+        "title": "Reinforcement Learning Basics",
+        "content": "Reinforcement learning is an area of machine learning concerned with how intelligent agents ought to take actions in an environment in order to maximize the notion of cumulative reward. The agent learns to make decisions by performing actions and seeing the results. Key concepts include the agent that makes decisions, the environment where actions are taken, states representing the current situation, actions available to the agent, rewards providing feedback, and the policy defining the agent's behavior. Popular algorithms include Q-learning, SARSA, and policy gradient methods.",
+        "source": "reinforcement_learning.pdf",
+        "metadata": {"topic": "rl", "difficulty": "advanced"}
+    },
+    {
+        "id": 7,
+        "title": "Natural Language Processing Overview",
+        "content": "Natural language processing is a subfield of linguistics, computer science, and artificial intelligence concerned with the interactions between computers and human language. It focuses on how to program computers to process and analyze large amounts of natural language data. Key tasks include tokenization, named entity recognition, sentiment analysis, machine translation, question answering, and text summarization. Modern NLP heavily relies on transformer architectures like BERT, GPT, and T5.",
+        "source": "nlp_overview.pdf",
+        "metadata": {"topic": "nlp", "difficulty": "beginner"}
+    },
+    {
+        "id": 8,
+        "title": "Transformer Architecture Explained",
+        "content": "The transformer is a deep learning architecture introduced in the 2017 paper 'Attention Is All You Need'. It relies entirely on self-attention mechanisms to compute representations of its input and output without using sequence-aligned recurrent architectures. Key components include multi-head self-attention that allows the model to focus on different parts of the input, positional encoding to maintain sequence order, feed-forward networks for processing, and layer normalization for training stability. Transformers have revolutionized NLP and are now used in computer vision and other domains.",
+        "source": "transformers.pdf",
+        "metadata": {"topic": "transformers", "difficulty": "advanced"}
+    },
+    {
+        "id": 9,
+        "title": "Retrieval Augmented Generation",
+        "content": "Retrieval Augmented Generation (RAG) is a technique that enhances LLM responses by retrieving relevant information from an external knowledge base before generating an answer. The process involves indexing documents into a vector database, embedding the user query, retrieving relevant document chunks using similarity search, and providing these chunks as context to the LLM. RAG helps reduce hallucinations, provides up-to-date information, and allows the model to access domain-specific knowledge without fine-tuning.",
+        "source": "rag_techniques.pdf",
+        "metadata": {"topic": "rag", "difficulty": "intermediate"}
+    },
+    {
+        "id": 10,
+        "title": "Vector Databases Comparison",
+        "content": "Vector databases are specialized databases designed to store, index, and query vector embeddings efficiently. Popular options include Pinecone which offers managed service with automatic scaling, Weaviate which provides hybrid search capabilities, ChromaDB which is lightweight and perfect for development, Milvus which is open-source and highly scalable, and FAISS which is Facebook's library for efficient similarity search. When choosing, consider factors like query latency, scalability requirements, filtering capabilities, and whether you need hybrid search support.",
+        "source": "vector_dbs.pdf",
+        "metadata": {"topic": "vector_db", "difficulty": "intermediate"}
+    },
+    {
+        "id": 11,
+        "title": "Embedding Models Deep Dive",
+        "content": "Embedding models convert text into dense vector representations that capture semantic meaning. OpenAI's text-embedding-ada-002 produces 1536-dimensional vectors and excels at general tasks. Sentence-transformers models like all-MiniLM-L6-v2 are smaller but effective for many use cases. BGE models from BAAI have shown strong performance in retrieval tasks. E5 models from Microsoft offer excellent multilingual support. The choice depends on your specific use case, latency requirements, and whether you need to run locally or can use APIs.",
+        "source": "embeddings.pdf",
+        "metadata": {"topic": "embeddings", "difficulty": "intermediate"}
+    },
+    {
+        "id": 12,
+        "title": "Cross-Encoder Reranking",
+        "content": "Cross-encoder reranking is a technique to improve retrieval quality by re-scoring initially retrieved documents. Unlike bi-encoders that encode query and document separately, cross-encoders process both together, allowing for more nuanced relevance scoring. The process involves first retrieving a large number of candidates using fast bi-encoder search, then reranking these candidates using a cross-encoder model. Popular cross-encoder models include MS MARCO MiniLM variants, BGE rerankers, and Cohere's rerank API. This approach significantly improves precision at the cost of additional latency.",
+        "source": "reranking.pdf",
+        "metadata": {"topic": "reranking", "difficulty": "advanced"}
+    },
+    {
+        "id": 13,
+        "title": "Prompt Engineering Best Practices",
+        "content": "Effective prompt engineering is crucial for getting good results from LLMs. Key techniques include being specific and clear about what you want, providing examples of desired output format (few-shot learning), breaking complex tasks into smaller steps (chain of thought), specifying the role or persona the model should adopt, and including constraints or rules the output should follow. For RAG systems, it's important to clearly separate context from instructions and tell the model what to do when the context doesn't contain the answer.",
+        "source": "prompt_engineering.pdf",
+        "metadata": {"topic": "prompts", "difficulty": "beginner"}
+    },
+    {
+        "id": 14,
+        "title": "Evaluation Metrics for RAG",
+        "content": "Evaluating RAG systems requires metrics at multiple levels. Retrieval metrics include precision@k measuring the fraction of relevant documents in top-k results, recall@k measuring the fraction of all relevant documents retrieved, and MRR (Mean Reciprocal Rank) focusing on the position of the first relevant result. Generation metrics include faithfulness measuring if the answer is supported by context, answer relevancy measuring if the answer addresses the question, and context relevancy measuring if retrieved context is useful. Frameworks like RAGAS and TruLens provide automated evaluation.",
+        "source": "evaluation.pdf",
+        "metadata": {"topic": "evaluation", "difficulty": "advanced"}
+    },
+    {
+        "id": 15,
+        "title": "Python for Machine Learning",
+        "content": "Python has become the dominant language for machine learning due to its simplicity and rich ecosystem. Essential libraries include NumPy for numerical computing, Pandas for data manipulation, Scikit-learn for traditional ML algorithms, TensorFlow and PyTorch for deep learning, and Hugging Face Transformers for working with pre-trained models. Jupyter notebooks provide an interactive development environment ideal for experimentation. Virtual environments using conda or venv help manage dependencies across different projects.",
+        "source": "python_ml.pdf",
+        "metadata": {"topic": "python", "difficulty": "beginner"}
+    }
+]
